@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2027-01-01T06:26:00.510Z",
+  "lastUpdated": "2027-01-02T05:48:55.135Z",
   "github": {
     "username": "AadithyaNayakV",
     "name": "Aadithya Nayak V",
     "avatarUrl": "https://avatars.githubusercontent.com/u/181184562?v=4",
     "profileUrl": "https://github.com/AadithyaNayakV",
     "publicRepos": 18,
-    "followers": 10,
+    "followers": 11,
     "featuredRepos": [
       {
         "id": 1201929905,
@@ -116,11 +116,11 @@
   "leetcode": {
     "username": "DKSbFeaWen",
     "profileUrl": "https://leetcode.com/u/DKSbFeaWen/",
-    "totalSolved": 748,
+    "totalSolved": 750,
     "easySolved": 352,
-    "mediumSolved": 357,
+    "mediumSolved": 359,
     "hardSolved": 39,
-    "ranking": 87715,
+    "ranking": 86785,
     "contestRating": null,
     "contestRank": null,
     "topPercentage": null
